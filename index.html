@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campfire</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Checkbox starts unchecked (fire off until tasks are completed) -->
+  <input type="checkbox" id="fire-state" hidden aria-hidden="true">
+
+  <div class="night-sky" aria-hidden="true">
+    <img src="assets/moon.png" alt="" class="pixel-moon">
+    <div class="star s1"></div>
+    <div class="star s2"></div>
+    <div class="star s3"></div>
+    <img src="assets/pine_tree.png" alt="" class="pixel-tree t1">
+    <img src="assets/pine_tree.png" alt="" class="pixel-tree t2">
+    <div class="ground-strip"></div>
+  </div>
+
+  <main class="campsite-container">
+    <header class="camp-header">
+      <h1>CAMPFIRE</h1>
+      <p class="streak-line">1 DAY STREAK</p>
+    </header>
+
+    <section class="fire-pit-section">
+      <div class="campfire-stage" aria-label="Campfire status">
+        <div class="pixel-glow"></div>
+        <img src="assets/campfire_on.png" alt="Campfire lit" class="fire-img fire-on-img">
+        <img src="assets/campfire_off.png" alt="Campfire out" class="fire-img fire-off-img">
+      </div>
+    </section>
+
+    <section class="habit-board">
+      <form action="#" method="get" class="add-habit-form">
+        <input 
+          type="text" 
+          name="habit"
+          placeholder="New habit..." 
+          maxlength="45"
+          required
+          autocomplete="off"
+        >
+        <button type="submit" class="btn btn-add">ADD</button>
+      </form>
+
+      <div class="habit-list">
+        <div class="habit-item">
+          <input type="checkbox" id="del-1" class="delete-checkbox" hidden>
+          <input type="checkbox" id="habit-1" class="habit-checkbox" checked hidden>
+          <label for="habit-1" class="btn-check" aria-label="Toggle done"></label>
+          <span class="habit-text">Read 15 pages</span>
+          <label for="del-1" class="btn-delete" role="button" tabindex="0">DEL</label>
+        </div>
+
+        <div class="habit-item">
+          <input type="checkbox" id="del-2" class="delete-checkbox" hidden>
+          <input type="checkbox" id="habit-2" class="habit-checkbox" hidden>
+          <label for="habit-2" class="btn-check" aria-label="Toggle done"></label>
+          <span class="habit-text">Drink 2L water</span>
+          <label for="del-2" class="btn-delete" role="button" tabindex="0">DEL</label>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
