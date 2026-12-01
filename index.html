@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Checkbox starts unchecked (fire off until tasks are completed) -->
+  <!-- Hidden checkbox to control fire state -->
   <input type="checkbox" id="fire-state" hidden aria-hidden="true">
 
   <div class="night-sky" aria-hidden="true">
@@ -29,8 +29,8 @@
     <section class="fire-pit-section">
       <div class="campfire-stage" aria-label="Campfire status">
         <div class="pixel-glow"></div>
-        <img src="assets/campfire_on.png" alt="Campfire lit" class="fire-img fire-on-img">
-        <img src="assets/campfire_off.png" alt="Campfire out" class="fire-img fire-off-img">
+        <!-- Animated Sprite Container -->
+        <div class="campfire-sprite"></div>
       </div>
     </section>
 
