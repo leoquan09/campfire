@@ -20,7 +20,7 @@ function getTodayString() {
 }
 
 function renderStreak() {
-  streakText.textContent = `${streak} day streak`;
+  streakText.textContent = `${streak} DAY STREAK`;
 }
 
 function updateFireState() {

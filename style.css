@@ -113,10 +113,19 @@ body {
   letter-spacing: 2px;
 }
 
+h6 {
+  padding-top: 6px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.7rem;
+  color: #fff6e0;
+  text-shadow: 4px 4px 0 var(--ink);
+  letter-spacing: 2px;
+}
+
 .streak-line {
   margin-top: 10px;
   font-family: 'Press Start 2P', monospace;
-  font-size: 0.68rem;
+  font-size: 0.9rem;
   color: var(--flame-yellow);
   text-shadow: 2px 2px 0 var(--ink);
 }
