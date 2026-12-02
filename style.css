@@ -19,14 +19,20 @@
   image-rendering: crisp-edges;
 }
 
+html {
+  background-color: var(--sky-top);
+  height: 100%;
+}
+
 body {
   font-family: 'VT323', monospace;
   background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bottom) 100%);
   color: var(--ink);
   min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   justify-content: center;
-  padding: 32px 16px 64px;
+  padding: calc(32px + env(safe-area-inset-top)) 16px calc(64px + env(safe-area-inset-bottom));
   position: relative;
   overflow-x: hidden;
 }
